@@ -1,0 +1,38 @@
+{
+  "payload_type": "whatsapp_webhook",
+  "_id": "conv1-status1",
+  "metaData": {
+    "entry": [
+      {
+        "changes": [
+          {
+            "field": "messages",
+            "value": {
+              "messaging_product": "whatsapp",
+              "metadata": {
+                "display_phone_number": "918329446654",
+                "phone_number_id": "629305560276479"
+              },
+              "statuses": [
+                {
+                  "id": "wamid.HBgMOTE5OTY3NTc4NzIwFQIAEhggMTIzQURFRjEyMzQ1Njc4OTA=",
+                  "meta_msg_id": "wamid.HBgMOTE5OTY3NTc4NzIwFQIAEhggMTIzQURFRjEyMzQ1Njc4OTA=",
+                  "recipient_id": "919937320320",
+                  "status": "delivered",
+                  "timestamp": "1754400005"
+                }
+              ]
+            }
+          }
+        ],
+        "id": "30164062719905277"
+      }
+    ],
+    "gs_app_id": "conv1-app",
+    "object": "whatsapp_business_account"
+  },
+  "createdAt": "2025-08-06 12:00:05",
+  "startedAt": "2025-08-06 12:00:05",
+  "completedAt": "2025-08-06 12:00:06",
+  "executed": true
+}
